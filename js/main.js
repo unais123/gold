@@ -36,7 +36,7 @@
           '<svg class="emblem logo-svg" viewBox="0 0 200 200" aria-hidden="true">' +
             '<circle cx="100" cy="112" r="56" fill="none" stroke="url(#nahacoGoldV)" stroke-width="6"/>' +
             '<polygon points="100,28 126,54 100,90 74,54" fill="url(#nahacoGoldV)"/>' +
-            '<text x="100" y="136" text-anchor="middle" fill="#16294D" font-family="Playfair Display, serif" font-size="60" font-weight="700">N</text>' +
+            '<text x="100" y="136" text-anchor="middle" fill="#16294D" font-family="Lora, serif" font-size="60" font-weight="700">N</text>' +
           '</svg>' +
           '<button class="btn btn-navy product-add">Add to Cart</button>' +
         '</div>' +
